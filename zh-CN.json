@@ -899,6 +899,7 @@
   "not-accessible": "无法访问",
   "not-connected": "未连接",
   "not-now": "以后再说",
+  "not-runnable": "此程序无法在这里运行。这是一个模拟器，只能运行其内置的程序。",
   "notepad": "记事本",
   "notification-area": "通知区域",
   "notification-area-help": "自定义区域中显示的图标和通知",

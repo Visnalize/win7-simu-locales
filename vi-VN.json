@@ -899,6 +899,7 @@
   "not-accessible": "Không thể truy cập",
   "not-connected": "Chưa kết nối",
   "not-now": "Để sau",
+  "not-runnable": "Không thể chạy chương trình này ở đây. Đây là trình mô phỏng, nên chỉ có thể chạy các chương trình tích hợp sẵn của nó.",
   "notepad": "Notepad",
   "notification-area": "Khu vực thông báo",
   "notification-area-help": "Tùy chỉnh các biểu tượng và thông báo xuất hiện trong khu vực",

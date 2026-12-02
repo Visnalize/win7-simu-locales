@@ -899,6 +899,7 @@
   "not-accessible": "Niedostępne",
   "not-connected": "Nie połączono",
   "not-now": "Nie teraz",
+  "not-runnable": "Tego programu nie można tu uruchomić. To jest symulator, więc może uruchamiać tylko własne wbudowane programy.",
   "notepad": "Notepad",
   "notification-area": "Obszar powiadomień",
   "notification-area-help": "Dostosuj, które ikony i powiadomienia pojawiają się w obszarze",

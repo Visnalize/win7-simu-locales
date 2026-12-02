@@ -899,6 +899,7 @@
   "not-accessible": "Not accessible",
   "not-connected": "Not connected",
   "not-now": "Not now",
+  "not-runnable": "This program can't run here. This is a simulator, so it can only run its own built-in programs.",
   "notepad": "Notepad",
   "notification-area": "Notification area",
   "notification-area-help": "Customize which icons and notifications appear in the area",

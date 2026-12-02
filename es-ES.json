@@ -899,6 +899,7 @@
   "not-accessible": "No accesible",
   "not-connected": "No conectado",
   "not-now": "Ahora no",
+  "not-runnable": "Este programa no se puede ejecutar aquí. Esto es un simulador, así que solo puede ejecutar sus propios programas integrados.",
   "notepad": "Notepad",
   "notification-area": "Área de notificación",
   "notification-area-help": "Personaliza qué iconos y notificaciones aparecen en el área",

@@ -899,6 +899,7 @@
   "not-accessible": "アクセスできません",
   "not-connected": "接続されていません",
   "not-now": "今はしない",
+  "not-runnable": "このプログラムはここでは実行できません。これはシミュレーターのため、内蔵のプログラムしか実行できません。",
   "notepad": "Notepad",
   "notification-area": "通知領域",
   "notification-area-help": "エリアに表示するアイコンと通知をカスタマイズします",

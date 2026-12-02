@@ -899,6 +899,7 @@
   "not-accessible": "Tidak dapat diakses",
   "not-connected": "Tidak tersambung",
   "not-now": "Nanti saja",
+  "not-runnable": "Program ini tidak dapat dijalankan di sini. Ini adalah simulator, jadi hanya dapat menjalankan program bawaannya sendiri.",
   "notepad": "Notepad",
   "notification-area": "Area notifikasi",
   "notification-area-help": "Sesuaikan ikon dan notifikasi mana yang muncul di area tersebut",

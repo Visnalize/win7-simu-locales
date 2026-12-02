@@ -899,6 +899,7 @@
   "not-accessible": "無法訪問",
   "not-connected": "未連線",
   "not-now": "以後再說",
+  "not-runnable": "此程式無法在這裡執行。這是一個模擬器，只能執行其內建的程式。",
   "notepad": "記事本",
   "notification-area": "通知區域",
   "notification-area-help": "自訂區域中顯示的圖標和通知",

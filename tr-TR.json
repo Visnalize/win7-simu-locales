@@ -899,6 +899,7 @@
   "not-accessible": "Erişilemez",
   "not-connected": "Bağlı değil",
   "not-now": "Şimdi değil",
+  "not-runnable": "Bu program burada çalıştırılamaz. Bu bir simülatördür, bu nedenle yalnızca kendi yerleşik programlarını çalıştırabilir.",
   "notepad": "Notepad",
   "notification-area": "Bildirim Alanı",
   "notification-area-help": "Alanda hangi simgelerin ve bildirimlerin görüneceğini özelleştirin",

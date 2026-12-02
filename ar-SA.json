@@ -899,6 +899,7 @@
   "not-accessible": "لا يمكن الوصول إليها",
   "not-connected": "غير متصل",
   "not-now": "ليس الآن",
+  "not-runnable": "لا يمكن تشغيل هذا البرنامج هنا. هذا محاكي، لذا يمكنه تشغيل برامجه المدمجة فقط.",
   "notepad": "Notepad",
   "notification-area": "منطقة الإعلام",
   "notification-area-help": "تخصيص الرموز والإخطارات التي تظهر في المنطقة",
