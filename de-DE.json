@@ -942,6 +942,7 @@
   "optionalfeatures": "Windows-Funktionen",
   "optionalfeatures-description": "Aktivieren Sie das zugehörige Kontrollkästchen, um eine Funktion zu aktivieren. Deaktivieren Sie das Kontrollkästchen, um eine Funktion zu deaktivieren. Ein ausgefülltes Kontrollkästchen bedeutet, dass nur ein Teil der Funktion aktiviert ist.",
   "optionalfeatures-error": "Es ist ein Fehler aufgetreten. Nicht alle Funktionen wurden erfolgreich geändert.",
+  "optionalfeatures-offline": "Windows konnte die für diese Funktionen benötigten Dateien nicht herunterladen. Stellen Sie sicher, dass das Gerät mit dem Internet verbunden ist, und versuchen Sie es erneut.",
   "optionalfeatures-wait": "Bitte warten Sie, während Windows die Funktionen ändert. Dieser Vorgang kann einige Minuten dauern.",
   "options": "Optionen",
   "or-login-with": "Oder melden Sie sich an mit:",

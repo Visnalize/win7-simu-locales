@@ -942,6 +942,7 @@
   "optionalfeatures": "Windows Features",
   "optionalfeatures-description": "To turn a feature on, select its check box. To turn a feature off, clear its check box. A filled box means that only part of the feature is turned on.",
   "optionalfeatures-error": "An error has occurred. Not all of the features were successfully changed.",
+  "optionalfeatures-offline": "Windows could not download the files these features need. Make sure the device is connected to the Internet, and then try again.",
   "optionalfeatures-wait": "Please wait while Windows makes changes to features. This might take several minutes.",
   "options": "Options",
   "or-login-with": "Or login with:",

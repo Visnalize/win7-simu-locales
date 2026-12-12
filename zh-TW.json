@@ -942,6 +942,7 @@
   "optionalfeatures": "Windows 功能",
   "optionalfeatures-description": "若要開啟功能，請選取其核取方塊。若要關閉功能，請清除其核取方塊。實心方塊表示只開啟功能的一部分。",
   "optionalfeatures-error": "發生錯誤。並未成功變更所有的功能。",
+  "optionalfeatures-offline": "Windows 無法下載這些功能所需的檔案。請確認裝置已連線到網際網路，然後再試一次。",
   "optionalfeatures-wait": "Windows 正在變更功能，請稍候。這可能需要幾分鐘的時間。",
   "options": "選項",
   "or-login-with": "或者使用以下方式登錄：",

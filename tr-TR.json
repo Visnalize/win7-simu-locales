@@ -942,6 +942,7 @@
   "optionalfeatures": "Windows Özellikleri",
   "optionalfeatures-description": "Bir özelliği açmak için onay kutusunu seçin. Bir özelliği kapatmak için onay kutusunu temizleyin. Dolu kutu, özelliğin yalnızca bir bölümünün açık olduğu anlamına gelir.",
   "optionalfeatures-error": "Bir hata oluştu. Özelliklerin tümü başarıyla değiştirilemedi.",
+  "optionalfeatures-offline": "Windows bu özelliklerin gerektirdiği dosyaları indiremedi. Cihazın İnternet'e bağlı olduğundan emin olun ve yeniden deneyin.",
   "optionalfeatures-wait": "Windows özelliklerde değişiklik yaparken lütfen bekleyin. Bu işlem birkaç dakika sürebilir.",
   "options": "Seçenekler",
   "or-login-with": "Veya şununla giriş yap:",

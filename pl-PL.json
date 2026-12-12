@@ -942,6 +942,7 @@
   "optionalfeatures": "Funkcje systemu Windows",
   "optionalfeatures-description": "Aby włączyć funkcję, zaznacz jej pole wyboru. Aby wyłączyć funkcję, wyczyść jej pole wyboru. Wypełnione pole oznacza, że jest włączona tylko część funkcji.",
   "optionalfeatures-error": "Wystąpił błąd. Nie wszystkie funkcje zostały pomyślnie zmienione.",
+  "optionalfeatures-offline": "System Windows nie mógł pobrać plików potrzebnych do tych funkcji. Upewnij się, że urządzenie jest połączone z Internetem, a następnie spróbuj ponownie.",
   "optionalfeatures-wait": "Czekaj, system Windows wprowadza zmiany w funkcjach. Może to potrwać kilka minut.",
   "options": "Opcje",
   "or-login-with": "Lub zaloguj się za pomocą:",

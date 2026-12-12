@@ -942,6 +942,7 @@
   "optionalfeatures": "Windows の機能",
   "optionalfeatures-description": "機能を有効にするには、チェック ボックスをオンにしてください。機能を無効にするには、チェック ボックスをオフにしてください。塗りつぶされたチェック ボックスは、機能の一部が有効になっていることを表します。",
   "optionalfeatures-error": "エラーが発生しました。一部の機能を変更できませんでした。",
+  "optionalfeatures-offline": "これらの機能に必要なファイルを Windows でダウンロードできませんでした。デバイスがインターネットに接続されていることを確認して、もう一度やり直してください。",
   "optionalfeatures-wait": "Windows で機能の変更を行っています。しばらくお待ちください。数分かかる場合があります。",
   "options": "オプション",
   "or-login-with": "または、次の方法でログインします。",

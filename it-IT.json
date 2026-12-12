@@ -942,6 +942,7 @@
   "optionalfeatures": "Funzionalità Windows",
   "optionalfeatures-description": "Per attivare una funzionalità, selezionare la relativa casella di controllo. Per disattivarla, deselezionare la casella. Una casella piena indica che solo una parte della funzionalità è attivata.",
   "optionalfeatures-error": "Si è verificato un errore. Non tutte le funzionalità sono state modificate.",
+  "optionalfeatures-offline": "Impossibile scaricare i file necessari per queste funzionalità. Verificare che il dispositivo sia connesso a Internet, quindi riprovare.",
   "optionalfeatures-wait": "Attendere mentre Windows apporta le modifiche alle funzionalità. L'operazione potrebbe richiedere alcuni minuti.",
   "options": "Opzioni",
   "or-login-with": "O accedi con:",

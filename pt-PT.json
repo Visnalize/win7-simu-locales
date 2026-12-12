@@ -942,6 +942,7 @@
   "optionalfeatures": "Funcionalidades do Windows",
   "optionalfeatures-description": "Para ativar uma funcionalidade, selecione a respetiva caixa de verificação. Para desativar uma funcionalidade, desmarque a respetiva caixa de verificação. Uma caixa preenchida significa que apenas parte da funcionalidade está ativada.",
   "optionalfeatures-error": "Ocorreu um erro. Nem todas as funcionalidades foram alteradas com êxito.",
+  "optionalfeatures-offline": "O Windows não conseguiu transferir os ficheiros de que estas funcionalidades necessitam. Certifique-se de que o dispositivo está ligado à Internet e tente novamente.",
   "optionalfeatures-wait": "Aguarde enquanto o Windows efetua alterações às funcionalidades. Esta operação poderá demorar vários minutos.",
   "options": "Opções",
   "or-login-with": "Ou faça o login com:",

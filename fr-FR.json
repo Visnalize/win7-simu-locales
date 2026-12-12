@@ -942,6 +942,7 @@
   "optionalfeatures": "Fonctionnalités de Windows",
   "optionalfeatures-description": "Pour activer une fonctionnalité, activez la case à cocher correspondante. Pour désactiver une fonctionnalité, désactivez la case à cocher correspondante. Une case à cocher pleine signifie qu'une partie seulement de la fonctionnalité est activée.",
   "optionalfeatures-error": "Une erreur s'est produite. Certaines fonctionnalités n'ont pas pu être modifiées.",
+  "optionalfeatures-offline": "Windows n'a pas pu télécharger les fichiers nécessaires à ces fonctionnalités. Vérifiez que l'appareil est connecté à Internet, puis réessayez.",
   "optionalfeatures-wait": "Veuillez patienter pendant que Windows modifie les fonctionnalités. Cette opération peut prendre plusieurs minutes.",
   "options": "Options",
   "or-login-with": "Ou connectez-vous avec :",

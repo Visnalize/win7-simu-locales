@@ -942,6 +942,7 @@
   "optionalfeatures": "Características de Windows",
   "optionalfeatures-description": "Para activar una característica, active la casilla correspondiente. Para desactivarla, desactive la casilla. Una casilla rellena indica que solo está activada una parte de la característica.",
   "optionalfeatures-error": "Se produjo un error. No se pudieron cambiar correctamente todas las características.",
+  "optionalfeatures-offline": "Windows no pudo descargar los archivos que necesitan estas características. Asegúrese de que el dispositivo está conectado a Internet e inténtelo de nuevo.",
   "optionalfeatures-wait": "Espere mientras Windows realiza los cambios en las características. Esta operación puede tardar varios minutos.",
   "options": "Opciones",
   "or-login-with": "O inicia sesión con:",

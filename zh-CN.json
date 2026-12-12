@@ -942,6 +942,7 @@
   "optionalfeatures": "Windows 功能",
   "optionalfeatures-description": "若要启用一种功能，请选择其复选框。若要关闭一种功能，请清除其复选框。填充的框表示仅启用该功能的一部分。",
   "optionalfeatures-error": "出现错误。并非所有功能都已成功更改。",
+  "optionalfeatures-offline": "Windows 无法下载这些功能所需的文件。请确保设备已连接到 Internet，然后重试。",
   "optionalfeatures-wait": "请稍候，Windows 正在更改功能。这可能需要几分钟时间。",
   "options": "选项",
   "or-login-with": "或者使用以下方式登录：",

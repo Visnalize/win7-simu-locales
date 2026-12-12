@@ -942,6 +942,7 @@
   "optionalfeatures": "Tính năng của Windows",
   "optionalfeatures-description": "Để bật một tính năng, hãy chọn hộp kiểm của tính năng đó. Để tắt một tính năng, hãy bỏ chọn hộp kiểm của tính năng đó. Hộp được tô đầy có nghĩa là chỉ một phần của tính năng được bật.",
   "optionalfeatures-error": "Đã xảy ra lỗi. Không phải tất cả các tính năng đều được thay đổi thành công.",
+  "optionalfeatures-offline": "Windows không thể tải xuống các tệp mà những tính năng này cần. Hãy đảm bảo thiết bị đã kết nối Internet, rồi thử lại.",
   "optionalfeatures-wait": "Vui lòng đợi trong khi Windows thực hiện thay đổi đối với các tính năng. Quá trình này có thể mất vài phút.",
   "options": "Tùy chọn",
   "or-login-with": "Hoặc đăng nhập bằng:",

@@ -942,6 +942,7 @@
   "optionalfeatures": "Característiques del Windows",
   "optionalfeatures-description": "Per activar una característica, seleccioneu-ne la casella. Per desactivar una característica, desmarqueu-ne la casella. Una casella plena vol dir que només una part de la característica està activada.",
   "optionalfeatures-error": "S'ha produït un error. No s'han pogut canviar totes les característiques.",
+  "optionalfeatures-offline": "El Windows no ha pogut baixar els fitxers que necessiten aquestes característiques. Assegureu-vos que el dispositiu estigui connectat a Internet i torneu-ho a provar.",
   "optionalfeatures-wait": "Espereu mentre el Windows fa canvis a les característiques. Pot trigar uns quants minuts.",
   "options": "Opcions",
   "or-login-with": "O inicieu sessió amb:",

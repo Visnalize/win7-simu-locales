@@ -942,6 +942,7 @@
   "optionalfeatures": "Fitur Windows",
   "optionalfeatures-description": "Untuk mengaktifkan fitur, pilih kotak centangnya. Untuk menonaktifkan fitur, kosongkan kotak centangnya. Kotak yang terisi berarti hanya sebagian fitur yang diaktifkan.",
   "optionalfeatures-error": "Terjadi kesalahan. Tidak semua fitur berhasil diubah.",
+  "optionalfeatures-offline": "Windows tidak dapat mengunduh file yang diperlukan fitur ini. Pastikan perangkat tersambung ke Internet, lalu coba lagi.",
   "optionalfeatures-wait": "Harap tunggu selagi Windows membuat perubahan pada fitur. Ini mungkin memerlukan waktu beberapa menit.",
   "options": "Pilihan",
   "or-login-with": "Atau masuk dengan:",
